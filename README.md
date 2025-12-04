@@ -5,6 +5,10 @@
 > **"Omega Sektörü'ne Hoş Geldiniz, Ben Muhammed. Göreviniz: Evreni Patlatmadan Günü Bitirmek."** 🌌
 
 Bu proje, kararsız ve tehlikeli maddelerin saklandığı **Kuantum Veri Ambarı**'nı simüle eden, 4 farklı dilde geliştirilmiş bir otomasyon sistemidir.
+1)C#
+2)JAVA
+3)PYTHON
+4)javascriipt
 
 
 
